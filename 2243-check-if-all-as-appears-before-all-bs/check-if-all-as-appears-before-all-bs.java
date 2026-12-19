@@ -5,7 +5,7 @@ class Solution {
         Arrays.sort(ch);
         for(int i = 0;i<s.length();i++){
             if(s.charAt(i)==ch[i]) count++;
-            else count = 0;
+            else break;
         }
         if(count==s.length()) return true;
         return false;
