@@ -5,7 +5,6 @@ class Solution {
             n+=words[i];
             if(s.equals(n))
                 return true;
-            if(n.length()>s.length()) return false;
         }
         return false;
     }
