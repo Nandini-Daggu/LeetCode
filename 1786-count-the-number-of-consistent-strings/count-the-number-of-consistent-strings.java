@@ -10,6 +10,8 @@ class Solution {
             for(char c:word.toCharArray()){
                 if(!st.contains(c)){
                     found = false;
+                    break
+                    ;
                 }
             }
             if(found) count++;
